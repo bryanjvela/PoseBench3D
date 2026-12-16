@@ -207,3 +207,17 @@ python readBinary.py --config configs/Not_Trained_With_Normalization/D3DP.yaml -
 
 
    
+
+---
+
+## 👥 Authors
+
+Saad Manzur\*, Bryan Vela\*, Brandon Vela\*, Aditya Agrawal, Lan-Anh Dang-Vu, David Li, Wayne Hayes
+
+University of California, Irvine
+
+\*Equal contribution
+
+📄 Paper: [arXiv:2505.10888](https://arxiv.org/abs/2505.10888)
+
+**Brandon Vela** ([@brandonvela](https://github.com/brandonvela)) worked on re-implementing and re-evaluating prior methods, cross-dataset evaluation (MPJPE and PA-MPJPE), and 3D-to-2D skeleton projection. His code was committed through Bryan Vela's account ([@bryanjvela](https://github.com/bryanjvela)).
